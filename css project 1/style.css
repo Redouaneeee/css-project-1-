@@ -1,0 +1,280 @@
+/* ================= RESET & GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #f8f9fa, #eef2f3);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ================= NAVBAR ================= */
+.header {
+  background-color: #1e293b;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 12px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-list a:hover {
+  background-color: #38bdf8;
+  color: #1e293b;
+  border-radius: 6px;
+}
+
+/* ================= SECTIONS (BASE) ================= */
+.section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+  animation: fadeUp 0.8s ease forwards;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease,
+    border 0.3s ease;
+}
+
+.section:hover {
+  transform: translateY(-6px);
+}
+
+/* ================= HOME (BLUE) ================= */
+.home:hover {
+  background-color: #f0f9ff;
+  border: 1px solid #38bdf8;
+  box-shadow: 0 18px 35px rgba(56, 189, 248, 0.3);
+}
+
+.home:hover h1 {
+  color: #0284c7;
+}
+
+/* ================= ABOUT (GREEN) ================= */
+#about:hover {
+  background-color: #f0fdf4;
+  border: 1px solid #22c55e;
+  box-shadow: 0 18px 35px rgba(34, 197, 94, 0.3);
+}
+
+#about:hover h2 {
+  color: #15803d;
+}
+
+/* ================= WORK (YELLOW) ================= */
+#work:hover {
+  background-color: #fefce8;
+  border: 1px solid #eab308;
+  box-shadow: 0 18px 35px rgba(234, 179, 8, 0.3);
+}
+
+#work:hover h2 {
+  color: #a16207;
+}
+
+/* ================= RESUME (PURPLE) ================= */
+#resume:hover {
+  background-color: #faf5ff;
+  border: 1px solid #a855f7;
+  box-shadow: 0 18px 35px rgba(168, 85, 247, 0.3);
+}
+
+#resume:hover h2 {
+  color: #7e22ce;
+}
+
+/* ================= CONTACT (RED) ================= */
+#contact:hover {
+  background-color: #fef2f2;
+  border: 1px solid #ef4444;
+  box-shadow: 0 18px 35px rgba(239, 68, 68, 0.3);
+}
+
+#contact:hover h2 {
+  color: #b91c1c;
+}
+
+/* ================= HOME TEXT ================= */
+.home {
+  text-align: center;
+}
+
+.home h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.home p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ================= HEADINGS ================= */
+.section h2 {
+  margin-bottom: 15px;
+  color: #1e293b;
+  border-bottom: 3px solid #e5e7eb;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+/* ================= WORK LIST ================= */
+.work-list {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.work-list li {
+  margin-bottom: 8px;
+}
+
+/* ================= VIDEO ================= */
+.video-title {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #1e293b;
+  text-align: center;          
+  margin: 0;                    
+  position: absolute;          
+  top: 120%;                    
+  left: 50%;                   
+  transform: translate(-50%, -50%); 
+  font-size: 2.5rem;            
+  font-family: Arial, sans-serif; 
+  color: #333;             
+}
+
+.video-container {
+  display: flex;
+  justify-content: center;
+}
+
+.video-container video {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.video-container video:hover {
+  transform: scale(1.03);
+}
+
+/* ================= TABLE ================= */
+.resume-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.resume-table th {
+  background-color: #1e293b;
+  color: white;
+}
+
+.resume-table th,
+.resume-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+/* ================= CONTACT FORM ================= */
+.contact-form {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+.contact-form button {
+  background-color: #38bdf8;
+  color: #1e293b;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(56, 189, 248, 0.4);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e293b;
+  color: white;
+  margin-top: 60px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+  .nav-list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .section {
+    margin: 30px 15px;
+    padding: 20px;
+  }
+}
